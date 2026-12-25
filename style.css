@@ -1,0 +1,90 @@
+/* Biodata design */
+
+.biodata-page {
+    text-align: center;
+    background: linear-gradient(135deg, #fff8fc, #f8f5ff);
+    padding: 30px 20px;
+    border-radius: 20px;
+}
+
+.biodata-title {
+    color: #9675a9;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile-photo {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 5px;
+    border: 5px solid #a36db0;
+    margin-bottom: 25px;
+}
+
+.profile-section h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.qualification {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.small-line {
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(to right, #8064bd, #d45b94);
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.details {
+    max-width: 750px;
+    margin: auto;
+}
+
+.detail-card {
+    background: #ffffff;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(150, 100, 150, 0.10);
+}
+
+.detail-card h3 {
+    color: #b45c83;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.detail-card p {
+    font-size: 19px;
+    color: #333;
+}
+
+@media(max-width:600px) {
+    .profile-section h1 {
+        font-size: 30px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .qualification {
+        font-size: 15px;
+    }
+}
